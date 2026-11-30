@@ -78,7 +78,7 @@ export default function AboutPage() {
                 </p>
 
                 <p>
-                  As Founder &amp; Principal Systems Architect, Arslan has engineered systems operating at scale across mission-critical environments: TextileMode ERP (managing PKR 3 crore / $107k/mo across 27 industrial looms with five back-office roles replaced by one system) and Belhide Operational Intelligence (eliminating 14% grading discrepancies across 3,000+ daily hides).
+                  As Founder &amp; Principal Systems Architect, Arslan has engineered systems operating at scale across mission-critical environments: TextileMode ERP (managing PKR 3 crore / $107k/mo across 27 industrial looms with ten back-office roles removed) and Belhide Operational Intelligence (eliminating 14% grading discrepancies across 3,000+ daily hides).
                 </p>
 
                 <div className="p-4 bg-bg-secondary/70 backdrop-blur-md border border-border-color text-xs text-text-muted leading-relaxed font-mono rounded-xl">

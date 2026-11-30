@@ -1,6 +1,6 @@
 import factsData from '@/data/facts.json';
 
-export type CaseType = 'Client work' | 'Own business' | 'Demo product';
+export type CaseType = 'Client work' | 'Own business' | 'Production system' | 'Demo product';
 export type Maturity = 'Running in production' | 'Prototype' | 'Design';
 
 export interface EvidenceItem {

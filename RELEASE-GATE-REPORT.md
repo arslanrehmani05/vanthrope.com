@@ -35,7 +35,7 @@ Per Non-Negotiable 2 & 3, all unresolved company facts are tracked as placeholde
 | `{{PRICING}}` | `FALLBACK_APPLIED` | `Scoped after discovery` | Fixed-price sprints and milestone quotes |
 | `{{GUARANTEE_TERMS}}`| `FALLBACK_APPLIED` | `Contract-backed acceptance tests agreed up front` | Specific, testable contractual milestones |
 | `{{QUICKFORMA_POLICY}}`| `RESTRICTED` | **HIDDEN / UNLINKED** | Suppressed per restrictive policy |
-| `{{ACCA_STATUS}}` | `RESTRICTED` | **HIDDEN** | No professional-qualification claim is published |
+| `{{FOUNDER_CREDENTIALS}}` | `RESTRICTED` | **HIDDEN** | No professional-qualification claim is published |
 | `{{INSURANCE_STATUS}}`| `UNRESOLVED` | `Professional indemnity details available in contract review` | Transparent insurance status |
 
 ---

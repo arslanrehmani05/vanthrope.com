@@ -6,7 +6,7 @@ export default function VerifiedProofStrip() {
   const metrics = [
     {
       evidence: getVerifiedEvidence('ev-tm-01'),
-      headline: '5 back-office roles → 1 system',
+      headline: '10 roles removed',
       subtext: '27 looms, PKR 3 crore/mo managed',
     },
     {

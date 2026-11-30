@@ -22,7 +22,7 @@ export interface CaseStudyItem {
   timeline: string;
   signedQuote?: { quote: string; author: string; role: string };
   whatIdDoDifferently: string;
-  caseType: 'Client work' | 'Own business' | 'Demo product';
+  caseType: 'Client work' | 'Own business' | 'Production system' | 'Demo product';
   maturity: 'Running in production' | 'Prototype' | 'Design';
   evidenceId: string;
 }
@@ -32,7 +32,7 @@ export const SEED_CASE_STUDIES: CaseStudyItem[] = [
     slug: 'textilemode-capacity-engine',
     title: 'TextileMode Capacity Engine',
     clientContext: 'Mid-market textile manufacturer operating 27 industrial looms with daily batch constraints.',
-    problem: 'Daily scheduling and production routing across 27 industrial looms relied on five back-office roles running manual spreadsheets, managing PKR 3 crore ($107,000/mo) in monthly throughput with persistent delivery backlogs.',
+    problem: 'Daily scheduling and production routing across 27 industrial looms relied on ten back-office roles (seven admin, finance and other computer-based roles, plus three clerks) running manual spreadsheets, managing PKR 3 crore ($107,000/mo) in monthly throughput with persistent delivery backlogs.',
     constraints: ['Must coordinate 27 industrial looms simultaneously', 'Zero tolerance for inventory over-commitments', 'Yarn color batching & changeover constraints'],
     solution: 'Engineered an automated capacity-matching system calculating loom throughput, yarn lots, and lead times with strict constraint satisfaction and continuous production oversight.',
     safetyGuardrails: [
@@ -41,7 +41,7 @@ export const SEED_CASE_STUDIES: CaseStudyItem[] = [
       'Immediate alert if yarn lot numbers mismatch warehouse ledger'
     ],
     results: [
-      { measure: '5 back-office roles → 1 system', method: 'Five back-office roles replaced by one system, per the signed engagement', period: '10+ months live in continuous production' },
+      { measure: '10 roles removed', method: 'Seven admin, finance and computer-based roles and three clerk roles removed', period: '10+ months live in continuous production' },
       { measure: 'PKR 3 crore ($107k/mo)', method: 'Continuous monthly loom production managed across 27 looms', period: '10+ months live in continuous production' }
     ],
     whatWentWrong: 'Initial algorithm did not account for 15-minute loom warm-up cycles, which caused minor shift-start discrepancies in week one.',
@@ -56,7 +56,7 @@ export const SEED_CASE_STUDIES: CaseStudyItem[] = [
   {
     slug: 'belhide-operational-intelligence',
     title: 'Belhide Operational Intelligence',
-    clientContext: 'Tannery processing facility and direct-to-consumer brand co-owned by the founder, processing high-volume raw hide skins and finished goods.',
+    clientContext: 'Tannery processing facility and direct-to-consumer leather brand, processing high-volume raw hide skins and finished goods.',
     problem: 'Over 3,000+ daily raw hide skins were tracked on physical paper tally clipboards, creating a 14% grading discrepancy between incoming intake logs and final inventory ledgers.',
     constraints: ['Harsh tannery floor environment requiring ruggedized tablet input', 'Fast-moving raw skin intake queues', 'Multi-stage wet-blue grading variations'],
     solution: 'Deployed deterministic tablet-first scan workflows with real-time lot yield tracking, replacing clipboards with barcode scanners and automated weight reconciliation.',
@@ -73,13 +73,8 @@ export const SEED_CASE_STUDIES: CaseStudyItem[] = [
     whatChanged: 'Implemented an offline-first IndexedDB buffer that syncs immediately when devices re-enter access points.',
     stack: ['Node.js', 'Next.js', 'Supabase / PostgreSQL', 'PWA / Offline-First', 'Barcode Engine'],
     timeline: '4 weeks initial build, ongoing production operations',
-    signedQuote: {
-      quote: 'Replacing clipboards with tablet scan workflows eliminated grading disputes at the sorting gate. Every single hide of the 3,000 processed daily is accounted for.',
-      author: 'Arslan Rehmani',
-      role: 'Founder & Systems Developer'
-    },
     whatIdDoDifferently: 'Would have implemented webhook signature verification and dead-letter queues on day one.',
-    caseType: 'Own business',
+    caseType: 'Production system',
     maturity: 'Running in production',
     evidenceId: 'ev-bh-01'
   },
