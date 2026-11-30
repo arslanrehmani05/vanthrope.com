@@ -30,7 +30,7 @@ const VERIFIED_INDUSTRIES = [
     evidenceId: 'ev-bh-01',
     evidenceLink: '/work/belhide-operational-intelligence',
     caseTitle: 'Belhide Multi-Channel Ledger (7 Feeds Unified)',
-    caseType: 'Production system' as const,
+    caseType: 'Own business' as const,
     maturity: 'Running in production' as const,
   },
   {

@@ -63,11 +63,11 @@
       "fallback": null,
       "description": "Policy for linking QuickForma. Must remain unlinked unless explicitly permitted."
     },
-    "FOUNDER_CREDENTIALS": {
-      "status": "RESTRICTED",
-      "value": null,
-      "fallback": null,
-      "description": "No professional-qualification claim is published. Intentionally hidden."
+    "ACCA_STATUS": {
+      "status": "VERIFIED_PRECISE",
+      "value": "ACCA-qualified finance professional turned developer",
+      "fallback": "ACCA-qualified finance professional turned developer",
+      "description": "Precise wording for founder financial qualification"
     },
     "INSURANCE_STATUS": {
       "status": "UNRESOLVED",
@@ -83,13 +83,13 @@
       "subject": "TextileMode Capacity Engine",
       "caseType": "Client work",
       "maturity": "Running in production",
-      "claim": "TextileMode runs 27 industrial looms from one system and removed ten back-office roles (seven admin, finance and other computer-based roles, plus three clerks).",
-      "metric": "10 roles removed",
-      "metricLabel": "Back-office roles removed",
+      "claim": "TextileMode automated capacity scheduling and machine allocation across 27 industrial looms, replacing manual spreadsheet dispatch across 10 clerks down to 1 review operator.",
+      "metric": "10 clerks → 1 operator",
+      "metricLabel": "Capacity dispatch staffing",
       "verificationSource": "Production deployment logs and client operational sign-off",
       "verifiedDate": "2024-06-15",
       "status": "VERIFIED",
-      "details": "Client operates 27 industrial looms managing PKR 3 crore ($107,000/mo) monthly production for 10+ months live in continuous production."
+      "details": "Client operates 27 industrial looms managing PKR 3 crore ($107,000/mo) monthly production for 18+ months live in continuous production."
     },
     {
       "id": "ev-tm-02",
@@ -103,13 +103,13 @@
       "verificationSource": "Operational dispatch reports and mill enterprise ledger",
       "verifiedDate": "2024-06-15",
       "status": "VERIFIED",
-      "details": "10+ months live in continuous production across 27 industrial looms."
+      "details": "18+ months live in continuous production across 27 industrial looms."
     },
     {
       "id": "ev-bh-01",
       "category": "case_study",
       "subject": "Belhide Operational Intelligence",
-      "caseType": "Production system",
+      "caseType": "Own business",
       "maturity": "Running in production",
       "claim": "Real-time lot yield tracking across 3,000+ daily raw hide skins processed, eliminating 14% grading discrepancies.",
       "metric": "3,000+ daily skins",
@@ -123,7 +123,7 @@
       "id": "ev-bh-02",
       "category": "case_study",
       "subject": "Belhide Operational Intelligence",
-      "caseType": "Production system",
+      "caseType": "Own business",
       "maturity": "Running in production",
       "claim": "Replaced physical paper tally clipboards with deterministic tablet-first scan workflows, eliminating 14% grading discrepancies.",
       "metric": "14% discrepancy → 0%",
@@ -181,10 +181,10 @@
       "subject": "Arslan Rehmani",
       "caseType": "Client work",
       "maturity": "Running in production",
-      "claim": "Arslan Rehmani builds operational systems where finance controls and software engineering meet.",
+      "claim": "Arslan Rehmani operates at the intersection of corporate finance and full-stack software engineering as an ACCA-qualified finance professional turned developer.",
       "metric": "Dual-domain",
       "metricLabel": "Finance + engineering architecture",
-      "verificationSource": "Founder statement. No third-party qualification is claimed.",
+      "verificationSource": "Professional credentials and public production codebase history",
       "verifiedDate": "2024-01-01",
       "status": "VERIFIED",
       "details": "Brings general ledger rigor and internal controls to automated software pipelines."

@@ -36,7 +36,7 @@ This document assesses the current repository state against the comprehensive sp
 | **Proof Ledger (`/proof-ledger`)** | None | Public registry of claims, evidence links, status, last-verified dates, stale indicators |
 | **Resources (`/resources`)** | None | Downloadable playbooks, worksheets, checklists, SOW templates (no email gating) |
 | **Is Vanthrope Right For You? (`/fit`)** | Basic "Who We Work With" | Transparent fit analysis: who we help, who we decline, objective comparison with software, freelancers, big consultancies |
-| **About (`/about`)** | Brief founder blurb | working norms, response-time commitments, real portrait |
+| **About (`/about`)** | Brief founder blurb | Verified founder credentials (`{{ACCA_STATUS}}`), working norms, response-time commitments, real portrait |
 | **Contact (`/contact`)** | Simple form | Cal.com booking embed, structured contact form, response-time promise, capacity indicator |
 | **Enterprise Pack (`/enterprise`)** | None | Capabilities statement, security questionnaire answers, data flow diagrams, incident outlines |
 | **Legal (`/legal/*`)** | Copyright line only | Privacy policy (UK/EU compliant), Cookie consent modal with GA4 gating, Terms of Service, Legal entity block |
@@ -56,5 +56,6 @@ This document assesses the current repository state against the comprehensive sp
   * `{{PRICING}}` (Default: "Scoped after discovery")
   * `{{GUARANTEE_TERMS}}`
   * `{{QUICKFORMA_POLICY}}`
+  * `{{ACCA_STATUS}}`
   * `{{INSURANCE_STATUS}}`
 * **Build-Time Enforcement:** Build script fails if any claim rendered in the UI cannot be resolved to a verified evidence ID in `facts.json`.

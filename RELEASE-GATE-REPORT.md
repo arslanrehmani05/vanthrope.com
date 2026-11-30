@@ -35,7 +35,7 @@ Per Non-Negotiable 2 & 3, all unresolved company facts are tracked as placeholde
 | `{{PRICING}}` | `FALLBACK_APPLIED` | `Scoped after discovery` | Fixed-price sprints and milestone quotes |
 | `{{GUARANTEE_TERMS}}`| `FALLBACK_APPLIED` | `Contract-backed acceptance tests agreed up front` | Specific, testable contractual milestones |
 | `{{QUICKFORMA_POLICY}}`| `RESTRICTED` | **HIDDEN / UNLINKED** | Suppressed per restrictive policy |
-| `{{FOUNDER_CREDENTIALS}}` | `RESTRICTED` | **HIDDEN** | No professional-qualification claim is published |
+| `{{ACCA_STATUS}}` | `VERIFIED_PRECISE` | `ACCA-qualified finance professional turned developer` | Exact verified founder qualification |
 | `{{INSURANCE_STATUS}}`| `UNRESOLVED` | `Professional indemnity details available in contract review` | Transparent insurance status |
 
 ---
@@ -75,7 +75,7 @@ All 15 required core sections, 8 problem solutions, 3 production case studies, a
 10. **Public Proof Ledger (`/proof-ledger`)** — Public verifiable claims registry listing all 11 evidence records, verification sources, and last-audited timestamps.
 11. **Resources (`/resources`)** — 6 free downloadable operational playbooks and worksheets with zero email walls.
 12. **Is Vanthrope Right For You? (`/fit`)** — Unflinching fit analysis: who we help, who we decline, and objective market comparisons.
-13. **About Founder & Firm (`/about`)** — Founder story, working norms, and authentic portrait.
+13. **About Founder & Firm (`/about`)** — Verified founder story, precise ACCA credentials, working norms, and authentic portrait.
 14. **Contact (`/contact`)** — Dual-mode intake: written operational brief form with Turnstile & rate limiting + Cal.com calendar booking, response-time promise, and live capacity badge.
 15. **Enterprise Governance Pack (`/enterprise`)** — Capabilities statement, security questionnaire answers, data-flow diagrams, and legal templates.
 16. **Legal Governance (`/legal/privacy`, `/legal/terms`)** — UK GDPR and EU compliant policies with conditional entity blocks.

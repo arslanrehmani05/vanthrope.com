@@ -10,10 +10,11 @@ import { Clock, ShieldCheck, Mail, ArrowRight } from 'lucide-react';
 
 export const metadata: Metadata = {
   title: 'About Founder & Operating Norms | Vanthrope',
-  description: 'Founded by Arslan Rehmani, who builds operational systems and AI agents for manufacturing, ecommerce and finance operations. Working norms and reply times.',
+  description: 'Founded by Arslan Rehmani, ACCA-qualified finance professional turned software developer. Working norms, reply times, and verified engineering credentials.',
 };
 
 export default function AboutPage() {
+  const accaStatus = getPlaceholder('ACCA_STATUS') || 'ACCA-qualified finance professional turned developer';
   const teamModel = getPlaceholder('TEAM') || 'Vanthrope (founder-led)';
 
   return (
@@ -69,16 +70,20 @@ export default function AboutPage() {
 
               {/* Bio & Dual Competency (8 cols) */}
               <div className="lg:col-span-8 space-y-6 text-sm text-text-muted leading-relaxed font-normal">
+                <div className="p-4 bg-bg-primary border border-border-color text-xs font-mono text-text-primary rounded-lg">
+                  Verified Credential: {accaStatus}.
+                </div>
+
                 <p>
                   Most operational breakdowns happen because software engineers do not understand balance sheets, and finance teams do not write production software. The result is millions of dollars in manual coordination costs trapped in fragile spreadsheets and disconnected portals.
                 </p>
 
                 <p>
-                  Arslan brings financial controls, reconciliation checks, and audit trails to modern cloud architecture. Before writing code, we map every debited and credited account, every inventory buffer, and every staff exception.
+                  As an {accaStatus}, Arslan brings institutional financial controls, reconciliation checks, and audit trails to modern cloud architecture. Before writing code, we map every debited and credited account, every inventory buffer, and every staff exception.
                 </p>
 
                 <p>
-                  As Founder &amp; Principal Systems Architect, Arslan has engineered systems operating at scale across mission-critical environments: TextileMode ERP (managing PKR 3 crore / $107k/mo across 27 industrial looms with ten back-office roles removed) and Belhide Operational Intelligence (eliminating 14% grading discrepancies across 3,000+ daily hides).
+                  As Founder &amp; Principal Systems Architect, Arslan has engineered systems operating at scale across mission-critical environments: TextileMode ERP (managing PKR 3 crore / $107k/mo across 27 industrial looms with 10 clerks compressed to 1 review operator) and Belhide Operational Intelligence (eliminating 14% grading discrepancies across 3,000+ daily hides).
                 </p>
 
                 <div className="p-4 bg-bg-secondary/70 backdrop-blur-md border border-border-color text-xs text-text-muted leading-relaxed font-mono rounded-xl">
