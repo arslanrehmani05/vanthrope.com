@@ -32,7 +32,7 @@ export const SEED_CASE_STUDIES: CaseStudyItem[] = [
     slug: 'textilemode-capacity-engine',
     title: 'TextileMode Capacity Engine',
     clientContext: 'Mid-market textile manufacturer operating 27 industrial looms with daily batch constraints.',
-    problem: 'Daily scheduling and production routing across 27 industrial looms required 10 dispatch clerks running manual spreadsheets, managing PKR 3 crore ($107,000/mo) in monthly throughput with persistent delivery backlogs.',
+    problem: 'Daily scheduling and production routing across 27 industrial looms relied on five back-office roles running manual spreadsheets, managing PKR 3 crore ($107,000/mo) in monthly throughput with persistent delivery backlogs.',
     constraints: ['Must coordinate 27 industrial looms simultaneously', 'Zero tolerance for inventory over-commitments', 'Yarn color batching & changeover constraints'],
     solution: 'Engineered an automated capacity-matching system calculating loom throughput, yarn lots, and lead times with strict constraint satisfaction and continuous production oversight.',
     safetyGuardrails: [
@@ -41,18 +41,13 @@ export const SEED_CASE_STUDIES: CaseStudyItem[] = [
       'Immediate alert if yarn lot numbers mismatch warehouse ledger'
     ],
     results: [
-      { measure: '10 clerks → 1 operator', method: 'Dispatch staffing compressed from manual spreadsheets to 1 review operator', period: '18+ months live in continuous production' },
-      { measure: 'PKR 3 crore ($107k/mo)', method: 'Continuous monthly loom production managed across 27 looms', period: '18+ months live in continuous production' }
+      { measure: '5 back-office roles → 1 system', method: 'Five back-office roles replaced by one system, per the signed engagement', period: '10+ months live in continuous production' },
+      { measure: 'PKR 3 crore ($107k/mo)', method: 'Continuous monthly loom production managed across 27 looms', period: '10+ months live in continuous production' }
     ],
     whatWentWrong: 'Initial algorithm did not account for 15-minute loom warm-up cycles, which caused minor shift-start discrepancies in week one.',
     whatChanged: 'Added calibration offsets for mechanical warm-up into the dispatch schema.',
     stack: ['Next.js', 'PostgreSQL', 'TypeScript', 'Tailwind CSS', 'Docker'],
-    timeline: '8 weeks from diagnostic sprint to floor deployment, 18+ months live in continuous production',
-    signedQuote: {
-      quote: 'We replaced a room of 10 dispatch clerks with 1 review operator. All 27 looms run on predictable batches with zero scheduling backlogs.',
-      author: 'Operations Director',
-      role: 'Textile Manufacturing Client (27 Industrial Looms)'
-    },
+    timeline: '8 weeks from diagnostic sprint to floor deployment, 10+ months live in continuous production',
     whatIdDoDifferently: 'Would have conducted on-site line observation during shift changeovers earlier in discovery.',
     caseType: 'Client work',
     maturity: 'Running in production',
@@ -108,11 +103,6 @@ export const SEED_CASE_STUDIES: CaseStudyItem[] = [
     whatChanged: 'Added automated bank fee splitting rules with dedicated ledger clearing accounts.',
     stack: ['Python', 'FastAPI', 'Next.js', 'PostgreSQL', 'Zod / Pydantic'],
     timeline: '6 weeks discovery to pilot sign-off, live in production',
-    signedQuote: {
-      quote: 'Our month-end close dropped from 3 business days to 45 minutes. The 98% match rate leaves our finance team only reviewing rare edge-case exceptions.',
-      author: 'Chief Financial Officer',
-      role: 'Mid-Market Distribution Client'
-    },
     whatIdDoDifferently: 'Built the fee split rule matrix into the initial intake sprint.',
     caseType: 'Client work',
     maturity: 'Running in production',

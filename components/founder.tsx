@@ -18,7 +18,7 @@ export default function Founder() {
             </h2>
             <div className="space-y-4 text-sm text-text-muted leading-relaxed font-normal">
               <p>
-                Arslan Rehmani operates at the unique intersection of corporate finance and full-stack software engineering. As an ACCA-qualified finance professional turned developer, he designs systems that directly influence balance sheets and business margins.
+                Arslan Rehmani builds operational systems where finance and software meet. He designs systems that directly influence balance sheets and business margins.
               </p>
               <p>
                 Since 2016, he has dedicated himself to a daily learning path across system architectures, data structures, and modern cloud deployment models. This dual capability allows him to diagnose operational leaks in mid-market companies and translate them directly into production-grade software.

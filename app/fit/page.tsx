@@ -46,7 +46,7 @@ export default function FitPage() {
     },
     {
       option: 'Vanthrope (Founder-Led)',
-      pros: 'Direct technical execution by an ACCA-qualified developer, fixed milestones, client cloud ownership, zero seat fees.',
+      pros: 'Direct technical execution by the founder, fixed milestones, client cloud ownership, zero seat fees.',
       cons: 'Selective capacity (we only take 2–3 active builds at any time).',
       verdict: 'Best for mid-market businesses that need production systems engineered without agency overhead.'
     }
